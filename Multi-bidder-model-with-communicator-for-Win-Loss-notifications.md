@@ -3,4 +3,4 @@ One possibility is to have NGINX as a load-balancer for HTTP requests , in this 
 
 [[images/vanilla-rtb-multibidder-communicator.png]]
 
-<img src=https://raw.githubusercontent.com/wiki/venediktov/vanilla-rtb/images/vanilla-rtb-multibidder-communicator.png width=600 height=600 />
+<img src=https://raw.githubusercontent.com/wiki/venediktov/vanilla-rtb/images/vanilla-rtb-multibidder-communicator.png width=800 height=600 />
