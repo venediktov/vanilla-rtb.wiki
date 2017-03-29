@@ -1,4 +1,7 @@
-One possibility is to have NGINX as a load-balancer for HTTP requests , in this case Host1 and Host2 are running our main stack and Host3 ( picked up as arbitrary)  is listening for Win/Loss notifications by pairing HTTP-handler with Communicator. Communicator delivers UDP-broadcast to every host on the network and collects ack basically UDP becomes R-UDP. The matching of the Win is done by each host, or ignored if it does not match uuid.
+One possibility is to have NGINX as a load-balancer for HTTP requests , in this case Host1 and Host2 are running our main stack and Host3 ( picked up as arbitrary)  is listening for Win notifications by pairing HTTP-handler with Communicator. Communicator delivers UDP-broadcast to every host on the network and collects ack basically UDP becomes R-UDP. The matching of the Win is done by each host, or ignored if it does not match uuid.
+This can even be even simplified and instead of R-UDP and 2 way guaranteed communication between master-banker/campaign-manager on one side and  bidders on the other use unreliable UDP broadcast with communicator on Host3 can simply notify bidders of changes to the budget after Win was applied to campaign budget.
+In the latter all campaigns budgets are kept in the central place e.g. master-banker.
+ 
 
 
 [[images/vanilla-rtb-multibidder-communicator.png]]
