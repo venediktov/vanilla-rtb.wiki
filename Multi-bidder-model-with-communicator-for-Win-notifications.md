@@ -7,5 +7,5 @@ In the latter all campaigns budgets are kept in the central place e.g. master-ba
 [[images/vanilla-rtb-multibidder-communicator.png]]
 
 
-In case when multiple bidders are running on the the same host, communicator must be used to do MPI-like communication with the bidders. Communicator supports similar to MPI broadcast/gather operations. The gather operation represented by collect() function of communicator. Collect function returns when either all bidders have responded or when the timer goes off, which ever comes first.
+In case when multiple bidders are running on the the same or different host, communicator must be paired with exchange_handler to do MPI-like communication with the bidders. Communicator supports similar to MPI broadcast/gather operations. The gather operation represented by collect() function of communicator. Collect function returns when either all bidders have responded or when the timer goes off, which ever comes first.
 
