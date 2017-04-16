@@ -6,8 +6,9 @@
 
 **Запустились 8 тредов + родительский процесс**
 
+
+**1) /test**
 ```
-1) /test
 Complete requests:      5000000
 Failed requests:        0
 Keep-Alive requests:    5000000
@@ -40,7 +41,7 @@ Cpu7  : 26.8%us, 28.2%sy,  0.0%ni, 40.2%id,  0.0%wa,  0.0%hi,  4.8%si,  0.0%st
 ```
 
 
-**2) auction**
+**2) /auction**
 
 ```
 Complete requests:      500000
@@ -92,10 +93,9 @@ HTML transferred:       3850693 bytes
 ```
 **Requests per second:    53223.82 [#/sec] (mean)**
 
-
+```
 2b.) ab -k -p BID_REQUEST_BANNER.json -T application/json -n 50000 -c 100 http://localhost:8081/openrtb_handler/auction/123
 
-```
 Concurrency Level:      100
 Time taken for tests:   1.134308 seconds
 Complete requests:      50000
