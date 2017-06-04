@@ -33,7 +33,7 @@ DSL::serialized_type
 
 ```
 using DSLT = DSL::GenericDSL<> ;
-exchange_handler<DSLT> openrtb_handler(std::chrono::milliseconds(config.data().handler_timeout_v1));
+exchange_handler<DSLT> openrtb_handler(std::chrono::milliseconds(40));
     openrtb_handler    
     .logger([](const std::string &data) {
         LOG(debug) << "request v2.2 data:" << data ;
