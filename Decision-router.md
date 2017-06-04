@@ -41,7 +41,7 @@ in JSON format , one can quickly imagine how those configuration can be loaded a
 ```
 {
 decision_routes : [
-   {index:0 , function:"request_user_data", true:1 , false:1},
+   {index:0 , function:"request_user_data", true:2 , false:1},
    {index:1 , function:"no_bid", true:-1 , false:-1},
    {index:2 , function:"auction_async" , true:-1 , false:-1 }
 ]
