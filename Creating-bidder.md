@@ -1,4 +1,4 @@
-# Creating a bidder is a 5 minute task
+# Creating bidder is a 5 minute task
 ```
 using DSLT = DSL::GenericDSL<> ;
 exchange_handler<DSLT> openrtb_handler(std::chrono::milliseconds(50))
