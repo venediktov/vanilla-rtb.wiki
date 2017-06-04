@@ -75,4 +75,4 @@ mapper as a template class accepting string_view structure used for BidRequest s
 ```
  using DSLT = DSL::GenericDSL<jsonv::string_view> ; 
 ```
-The string_view is a string structure having no ownership of the data and it can be passed to functions by copy as it represents begin address of a string and the size of string. Few things to remember though , because it does not own memory the actual string it points to has to be valid for the life cycle of your string_view.
+The string_view is a string structure having no ownership of the data and it can be passed to functions by copy as it represents begin address of a string and the size of string. Few things to remember though , because it does not own memory the actual string it points to has to be valid for the life time of your string_view.
