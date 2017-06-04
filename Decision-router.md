@@ -2,7 +2,7 @@
 
 vanilla-rtb provides developers with a set of infrastructure classes capable to help you streamline development effort.
 
-our core and common directories have some interesting classes designed by our team to allow you configuring your logical routes when bidding on impressions.
+our core and common directories have some classes designed by our team to allow you configuring your logical routes when bidding on impressions.
 
 
 * [rtb/](../../tree/master/rtb/) -- RTB framework
