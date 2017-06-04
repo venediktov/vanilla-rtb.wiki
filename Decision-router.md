@@ -30,7 +30,7 @@ const decision_router_type::decision_tree_type decision_tree = {{
     }};
     decision_router_type decision_router(decision_tree);
 ```
-What you just set up are the decision routes based on outcome of function handler, provided you have configuration 
+What just happened is creation of decision routes based on outcome of function handler, provided you have configuration 
 in JSON format , one can quickly imagine how those configuration can be loaded as decision routes in C++ code.
 
 ```
