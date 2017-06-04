@@ -71,7 +71,7 @@ exchange_handler<DSLT25> openrtb_handler_25(std::chrono::milliseconds(40));
 });
 ```
 To make your stack outperform you should use zero-copy , zero-memory allocation , so to achieve that we provided
-way to do that by allowing you to specify string_view structure used for BidRequest strings
+way to do that by allowing you to specify string_view structure used for BidRequest strings, so when string_view passed to DSL parsers it will not allocate memory on the heap or copy bytes from original incoming json data.
 ```
  using DSLT = DSL::GenericDSL<jsonv::string_view> ; 
 ```
