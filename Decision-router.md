@@ -4,15 +4,20 @@ vanilla-rtb provides developers with a set of infrastructure classes capable to 
 
 our core and common directories have some interesting classes designed by our team to allow you configuring your logical routes when bidding on impressions.
 
- [decision_tree](https://github.com/venediktov/vanilla-rtb/blob/master/rtb/common/decision_tree.hpp)
+
+* [rtb/](../../tree/master/rtb/) -- RTB framework
+  * [core/](../../tree/master/rtb/core/) -- generic structures shared in the project ( RTB specific )
+  * [common/](../../tree/master/rtb/common) -- generic RTB agnostic structures 
+     * [decision_tree.hpp](../../tree/master/rtb/common/decision_tree.hpp)
 
 and first implementation based on this class in our examples
 
- [decision_router](https://github.com/venediktov/vanilla-rtb/blob/master/examples/bidder/decision_router.hpp)
+* [examples/](../../tree/master/examples) -- root to our sandbox with examples
+  * [bidder/](../../tree/master/examples/bidder) -- collection of application specific classes to support targeting
+    * [decision_router.hpp](../../tree/master/examples/bidder/decision_router.hpp)
+    * [http_bidder_test.hpp](../../tree/master/examples/bidder/http_bidder_test.cpp)
 
 used in our example for simple and most effective http_bidder **capable to bid on every impression @ 50K QPS**
-
- [http_bidder](https://github.com/venediktov/vanilla-rtb/blob/master/examples/bidder/http_bidder_test.cpp)
 
 Here is a snapshot of code with utilization of logical routes aka decisions based on outcome of actions
 
