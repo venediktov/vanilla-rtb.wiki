@@ -53,3 +53,4 @@ Sometimes during customization you may be able to refer to openrtb components li
 openrtb::Impression<T>
 openrtb::App
 However, if your product not openRTB compliant then all bets are off you will have to create your own BidRequest/BidResponse suite of classes and also write your own custom DSL mapper.
+That's few hour job if you follow our code.
