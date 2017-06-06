@@ -1,8 +1,13 @@
-Vanilla uses DSL mapper in its stack . 
+Vanilla uses DSL mapper from jsonv github project in its stack and zero-copy, zero-allocation json parsers
+located in vanilla-rtb/parsers directory. 
+
+![DSL image](https://raw.githubusercontent.com/tgockel/json-voorhees/master/doc/conversions.png)
+
+
 The mapper works with boost::optional and it allows us to have missing fields in the message as long as openrtb::BidRequest uses boost::optional for that field. 
 if you are planning to use different openRTB version other then we ship with vanilla-rtb we recommend doing it the followin way.
 
-- Your project should be independent from vanilla-rtb , you don't want to modify our code in your fork as we periodically  update our stack especially examples folder.
+- Your project should be **independent from vanilla-rtb** , you don't want to modify our code in your fork as we periodically  update our stack especially examples folder.
 - Please use this model cmake project https://github.com/vanilla-rtb/rapid-bidder , it pulls vanilla-rtb as github 
 submodule
 - after you created directory outside of vanilla-rtb stack ( you can have same name directory DSL , placing under the
