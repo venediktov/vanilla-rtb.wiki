@@ -13,6 +13,7 @@ performance of DSL mapper.
 
 However if you decide to make very custom BidRequest not openRTB standard , this can be achieved by writing following code in your project's namespace.
 
+**weibo_dsl.hpp:**
 ```C++
 //Put this file into $project-root/DSL
 #include "your-project-root/DSL/openrtb_weibo.hpp"
@@ -27,7 +28,7 @@ class WeiboDSL {
 //....
 }; 
 ```
-
+**openrtb_weibo.hpp:**
 ```C++
 //If you need to reuse some classes from vanilla-rtb
 #include "rtb/core/openrtb.hpp"
