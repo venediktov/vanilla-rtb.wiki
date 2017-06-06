@@ -14,6 +14,9 @@ performance of DSL mapper.
 However if you decide to make very custom BidRequest not openRTB standard , this can be achieved by writing following code in your project's namespace.
 
 ```C++
+//Put this file into $project-root/DSL
+#include "your-project-root/DSL/openrtb_weibo.hpp"
+
 template<typename T=std::string , unsigned int Size=128>
 class WeiboDSL {
  using deserialized_type = openrtb::weibo::BidRequest<T>;
@@ -26,6 +29,8 @@ class WeiboDSL {
 ```
 
 ```C++
+#include "rtb/core/openrtb.hpp"
+
 namespace openrtb { namespace weibo {
       template<typename T>
       struct BidRequest {
