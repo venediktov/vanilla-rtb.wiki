@@ -4,19 +4,19 @@ located in vanilla-rtb/parsers directory.
 ![DSL image](https://raw.githubusercontent.com/tgockel/json-voorhees/master/doc/conversions.png)
 
 
-The mapper works with boost::optional and it allows us to have missing fields in the message as long as openrtb::BidRequest uses boost::optional for that field. 
-if you are planning to use different openRTB version other then we ship with vanilla-rtb we recommend doing it the followin way.
+The mapper works with **boost::optional** and it allows us to have missing fields in the message as long as openrtb::BidRequest uses **boost::optional** for that field. However,  if you decide to use **std::optional** it will
+work too provided you pass **flags to cmake** before you build **jsonv** under **vanilla-rtb**.
+if you are planning to use different **openRTB** version other then we ship with **vanilla-rtb** we recommend doing it the following way.
 
 - Your project should be **independent from vanilla-rtb** , you don't want to modify our code in your fork as we periodically  update our stack especially examples folder.
-- Please use this model cmake project https://github.com/vanilla-rtb/rapid-bidder , it pulls vanilla-rtb as github 
-submodule
+- Please use this cmake project https://github.com/vanilla-rtb/rapid-bidder as a model for your future project it pulls vanilla-rtb as github submodule however if you decide you don't want to wait for our fixes we recommend creating gh-subtree.
 - after you created directory outside of vanilla-rtb stack ( you can have same name directory DSL , placing under the
 root of your project , so in case of our model repository rapid-bidder it would be placed https://github.com/vanilla-rtb/rapid-bidder/ DSL
-- if you add new fields to your custom::BidRequest, and make them optional even though they are optional the DSL extractor needs to know how to map them in case they are sent. So, if you see field in openrtb::BidRequest as optional , most likely we already provided DSL mapping code for them and you don't have to do anything , you can simply ignore sending this field in the message if this field not used in your message protocol. Basically if you see extra field don't rush to remove it may still work for you 
-- depending on if your goal very low latency , then  should not keep a lot of optional unused fields as it effect 
-performance of DSL mapper.  
+- if you add new fields to your **custom::BidRequest**, and make them optional even though they are optional the DSL extractor needs to know how to map them in case they are received. So, if you see field in **openrtb::BidReques**t as optional , most likely we already provided DSL mapping code for them and you don't have to do anything , you can simply ignore sending this field in the message if this field not used in your message protocol. Basically if you see extra field don't rush to remove it may still work for you 
+- depending on if your goal is low latency , then you should not keep a lot of optional unused fields as it effect 
+performance of DSL mapper.
 
-However if you decide to make very custom BidRequest not openRTB standard , this can be achieved by writing following code in your project's namespace.
+However if you decide to make very custom **BidRequest** not openRTB standard , this can be achieved by writing following code in your project's namespace.
 
 **weibo_dsl.hpp:**
 ```C++
