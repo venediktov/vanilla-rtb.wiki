@@ -29,6 +29,7 @@ class WeiboDSL {
 ```
 
 ```C++
+//If you need to reuse some classes from vanilla-rtb
 #include "rtb/core/openrtb.hpp"
 
 namespace openrtb { namespace weibo {
