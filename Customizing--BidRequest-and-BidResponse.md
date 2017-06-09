@@ -18,27 +18,28 @@ performance of DSL mapper.
 
 However if you decide to make very custom **BidRequest** not openRTB standard , this can be achieved by writing following code in your project's namespace.
 
-**weibo_dsl.hpp:**
+**weibo_dsl_mapper.hpp:**
 ```C++
-//Put this file into $project-root/DSL
-#include "your-project-root/DSL/openrtb_weibo.hpp"
+//Put this file into $your-project-root/DSL
+#include "your-project-root/DSL/weibo_dsl_mapper.hpp"
 
-template<typename T=std::string , unsigned int Size=128>
-class WeiboDSL {
- using deserialized_type = openrtb::weibo::BidRequest<T>;
- using serialized_type = openrtb::weibo::BidResponse<T>;
- using parse_error_type = jsonv::parse_error;
-//....
-//....
-//....
+template<typename T>
+class weibo_dsl_mapper {
+ using deserialized_type = weibo::BidRequest<T>; //needed for GenericDSL
+ using serialized_type   = weibo::BidResponse<T>; //needed for GenericDSL
+ using parse_error_type  = jsonv::parse_error; //needed for GenericDSL
+//Your other 'using'  
+//and
+//mapping code goes here
+//follow our new rtb/DSL/dsl_mapper.hpp
 }; 
 ```
-**openrtb_weibo.hpp:**
+**weibo.hpp:**
 ```C++
 //If you need to reuse some classes from vanilla-rtb
 #include "rtb/core/openrtb.hpp"
 
-namespace openrtb { namespace weibo {
+namespace weibo {
       template<typename T>
       struct BidRequest {
         ~BidRequest() {}
@@ -52,11 +53,13 @@ namespace openrtb { namespace weibo {
         boost::optional<openrtb::User<T>> user;  //用户对象
         AuctionType at;                 // 竞拍方式 2 二阶竞价
 };
-}}
+}
 ```
+In your bidder now you should use vanilla class GenericDSL \:
+using DSLT = DSL::GenericDSL<std::string, weibo_dsl_mapper> ;
 
 Sometimes during customization you may be able to refer to openrtb components like in above example
 openrtb::Impression<T>
 openrtb::App
-However, if your product not openRTB compliant then all bets are off you will have to create your own BidRequest/BidResponse suite of classes and also write your own custom DSL mapper.
+However, if your product not openRTB compliant then all bets are off you will have to create your own BidRequest/BidResponse suite of classes and also write your own custom DSL mapper weibo_dsl_mapper.hpp listed above.
 That's few hour job if you follow our code.
