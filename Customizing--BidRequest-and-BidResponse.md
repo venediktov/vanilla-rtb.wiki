@@ -20,8 +20,11 @@ However if you decide to make very custom **BidRequest** not openRTB standard , 
 
 **weibo_dsl_mapper.hpp:**
 ```C++
-//Put this file into $your-project-root/DSL
-#include "your-project-root/DSL/weibo_dsl_mapper.hpp"
+
+#include "path-to-your-file/weibo.hpp"
+#include "core/openrtb.hpp" //If you need to reuse some classes from vanilla-rtb
+#include <vector>
+#include <boost/optional.hpp>
 
 template<typename T>
 class weibo_dsl_mapper {
@@ -31,7 +34,7 @@ class weibo_dsl_mapper {
 //Your other 'using'  
 //and
 //mapping code goes here
-//follow our new rtb/DSL/dsl_mapper.hpp
+//follow our new rtb/DSL/dsl_mapper.hpp code for DSL mapping example
 }; 
 ```
 **weibo.hpp:**
@@ -57,10 +60,10 @@ namespace weibo {
 ```
 In your bidder now you should continue using vanilla class GenericDSL \:
 
-using DSLT = DSL::GenericDSL<std::string, weibo_dsl_mapper> ;
+**using DSLT = DSL::GenericDSL<std::string, weibo_dsl_mapper> ;**
 
 Sometimes during customization you may be able to refer to openrtb components like in above example
-openrtb::Impression<T>
-openrtb::App
-However, if your product not openRTB compliant then all bets are off you will have to create your own BidRequest/BidResponse suite of classes and also write your own custom DSL mapper weibo_dsl_mapper.hpp listed above.
+**openrtb::Impression<T>**
+**openrtb::App**
+However, if your product is not **openRTB** compliant then all bets are off you will have to create your own **BidRequest** / **BidResponse** suite of classes and also write your own custom **DSL** mapper **weibo_dsl_mapper.hpp** listed above.
 That's few hour job if you follow our code.
