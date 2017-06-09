@@ -55,7 +55,8 @@ namespace weibo {
 };
 }
 ```
-In your bidder now you should use vanilla class GenericDSL \:
+In your bidder now you should continue using vanilla class GenericDSL \:
+
 using DSLT = DSL::GenericDSL<std::string, weibo_dsl_mapper> ;
 
 Sometimes during customization you may be able to refer to openrtb components like in above example
