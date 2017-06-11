@@ -14,19 +14,24 @@ exchange_handler<DSLT> openrtb_handler(std::chrono::milliseconds(50))
     });
 ```
 **vanilla-rtb is using DSL mappers for conversion from json request to C++ structures**
-**as long as your custom DSL defines  2 types**
+**as long as your custom mapper defines  3 types**
 
 ```
-DSL::deserialized_type
-DSL::serialized_type
+deserialized_type
+serialized_type
+error_type 
 ```
-### and 2 functions
+
+### it should  work with our GenericDSL class listed below.
 
 ``` 
- 1. template<typename string_view_type>
- deserialized_type extract_request(const string_view_type & bid_request) 
-
- 2. jsonv::value create_response(const serialized_type & bid_response)
+    template<typename T=std::string , template<class> class Mapper = DSL::dsl_mapper, unsigned int Size=128>
+    class GenericDSL : public Mapper<T>  {
+            
+    public:
+        using deserialized_type = typename Mapper<T>::deserialized_type;
+        using serialized_type = typename Mapper<T>::serialized_type;
+        using parse_error_type = typename Mapper<T>::parse_error_type;
 ```
 ### vanilla-rtb works with any version of openRTB , so for example if you want to use our stack with both openRTB 2.5 and also continue support to openRTB 2.2 we provided,  create your own in the new namespace DSL::v25::CustomDSL and add
 ### exchange handler to the same executable by providing different CRUD endpoint or run it in a separate process listening on a different port.
