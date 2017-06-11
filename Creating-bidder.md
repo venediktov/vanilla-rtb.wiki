@@ -45,7 +45,7 @@ exchange_handler<DSLT> openrtb_handler(std::chrono::milliseconds(40));
         return  BidResponse();
 });
 
-using DSLT25 = DSL::v25::CustomDSL<> ;
+using DSLT25 = DSL::GenericDSL<std::string, dsl_mapper_25> ; //dsl_mapper_25 is your custom mapper based on v.2.5
 exchange_handler<DSLT25> openrtb_handler_25(std::chrono::milliseconds(40));
     openrtb_handler_25
     .logger([](const std::string &data) {
@@ -58,6 +58,8 @@ exchange_handler<DSLT25> openrtb_handler_25(std::chrono::milliseconds(40));
         return  BidResponse();
 });
 ```
+Please visit wiki [Customizing-BidRequest-and-BidResponse](../../wiki/Customizing--BidRequest-and-BidResponse)
+
 **Create CRUD handlers for your 2.2 and 2.5 exchange handlers**
 ```
  restful_dispatcher_t dispatcher(ep.root) ;
@@ -74,5 +76,6 @@ To make your stack outperform you should use zero-copy , zero-memory allocation 
 mapper as a template class accepting string_view structure used for BidRequest strings as a template parameter, so when string_view is passed to DSL mapper , the mapper does not allocate memory on the heap or copy bytes from original incoming json data into the the string.
 ```
  using DSLT = DSL::GenericDSL<jsonv::string_view> ; 
+ using DSLT25 = DSL::GenericDSL<jsonv::string_view, dsl_mapper_25> ;
 ```
 The string_view is a string structure having no ownership of the data and it can be passed to functions by copy as it represents begin address of a string and the size of string. Few things to remember though , because it does not own memory the actual string it points to has to be valid for the life time of your string_view.
