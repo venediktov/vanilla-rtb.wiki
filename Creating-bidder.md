@@ -58,7 +58,7 @@ exchange_handler<DSLT25> openrtb_handler_25(std::chrono::milliseconds(40));
         return  BidResponse();
 });
 ```
-Please visit wiki [Customizing-BidRequest-and-BidResponse](../../wiki/Customizing--BidRequest-and-BidResponse)
+Please visit wiki [Customizing--BidRequest-and-BidResponse](../../wiki/Customizing--BidRequest-and-BidResponse)
 
 **Create CRUD handlers for your 2.2 and 2.5 exchange handlers**
 ```
