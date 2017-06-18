@@ -36,7 +36,9 @@ const decision_router_type::decision_tree_type decision_tree = {{
     decision_router_type decision_router(decision_tree);
 ```
 What just happened is creation of decision routes based on outcome of function handler. 
-How can you automate creation of those routes without writing code.
+
+How can you automate creation of those routes without writing code ?
+
 Let's take Json as supported by vanilla text format and create a file describing those routes above.
 
 ```
