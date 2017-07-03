@@ -13,3 +13,23 @@ cd cmake
 sudo make -j4 install
 
 ```
+### Boost
+remove old version of Boost
+```bash 
+dpkg -S /usr/include/boost/version.hpp
+-> libboost1.58-dev:amd64: /usr/include/boost/version.hpp
+sudo apt-get autoremove libboost1.58-dev:amd64
+```
+Download version >= 1.60 
+```bash
+mkdir boost160
+wget --no-check-certificate --quiet -O - http://sourceforge.net/projects/boost/files/boost/1.60.0/boost_1_60_0.tar.gz | tar --strip-components=1 -xz -C boost160
+cd boost160 
+./bootstrap.sh --with-toolset=gcc --with-libraries=program_options,system,regex,serialization,log,date_time
+./b2 toolset=gcc install --prefix=/usr/include
+```
+If you don't use --prefix=  boost by default gets installed into /usr/local/include  
+
+### Building project with boost installed not in /usr/include or /usr/local/include 
+
+cmake -DCMAKE_BUILD_TYPE=Release **-DCMAKE_INSTALL_PREFIX=/path/to/boost-dir** .. -G "Unix Makefiles"
