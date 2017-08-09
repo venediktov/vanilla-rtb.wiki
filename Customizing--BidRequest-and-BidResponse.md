@@ -1,4 +1,4 @@
-Vanilla uses DSL mapper from jsonv github project in its stack and zero-copy, zero-allocation json parsers
+Vanilla by default uses DSL mapper from jsonv github project in its stack and zero-copy, zero-allocation json parsers
 located in vanilla-rtb/parsers directory. 
 
 ![DSL image](https://raw.githubusercontent.com/tgockel/json-voorhees/master/doc/conversions.png)
