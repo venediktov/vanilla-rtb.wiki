@@ -26,7 +26,7 @@ exchange_handler<DSLT> openrtb_handler(std::chrono::milliseconds(50))
 **it should  work with our GenericDSL class listed below.**
 
 ```C++
-  template<typename T=std::string , template<class> class Mapper = DSL::dsl_mapper, unsigned int Size=128>
+  template<typename T=std::string , template<class, unsigned int...> class Mapper = DSL::dsl_mapper>
   class GenericDSL : public Mapper<T>  {
             
   public:
