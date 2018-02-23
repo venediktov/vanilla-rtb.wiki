@@ -36,5 +36,7 @@ cmake -DCMAKE_BUILD_TYPE=Release **-DCMAKE_INSTALL_PREFIX=/path/to/boost-dir** .
 
 
 ## For Mac 
-```brew install cmake```
-```brew install boost```
+```
+brew install cmake
+brew install boost
+```
