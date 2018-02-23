@@ -35,7 +35,7 @@ If you don't use --prefix=  boost by default gets installed into /usr/local/incl
 cmake -DCMAKE_BUILD_TYPE=Release **-DCMAKE_INSTALL_PREFIX=/path/to/boost-dir** .. -G "Unix Makefiles"
 
 
-## For Mac 
+## For Mac OS
 
 ### Install Homebrew if you don't have it already
 ```
