@@ -47,3 +47,5 @@ brew doctor
 brew install cmake
 brew install boost
 ```
+
+https://github.com/venediktov/vanilla-rtb/blob/master/README.md
