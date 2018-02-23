@@ -26,7 +26,7 @@ mkdir boost160
 wget --no-check-certificate --quiet -O - http://sourceforge.net/projects/boost/files/boost/1.60.0/boost_1_60_0.tar.gz | tar --strip-components=1 -xz -C boost160
 cd boost160 
 ./bootstrap.sh --with-toolset=gcc --with-libraries=program_options,system,regex,serialization,log,date_time
-./b2 toolset=gcc install --prefix=/usr/include
+sudo ./b2 toolset=gcc install --prefix=/usr/include
 ```
 If you don't use --prefix=  boost by default gets installed into /usr/local/include  
 
