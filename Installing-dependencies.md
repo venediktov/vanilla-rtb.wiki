@@ -33,3 +33,8 @@ If you don't use --prefix=  boost by default gets installed into /usr/local/incl
 ### Building project with boost installed not in /usr/include or /usr/local/include 
 
 cmake -DCMAKE_BUILD_TYPE=Release **-DCMAKE_INSTALL_PREFIX=/path/to/boost-dir** .. -G "Unix Makefiles"
+
+
+## For Mac 
+```brew install cmake```
+```brew install boost```
