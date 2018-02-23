@@ -37,7 +37,7 @@ cmake -DCMAKE_BUILD_TYPE=Release **-DCMAKE_INSTALL_PREFIX=/path/to/boost-dir** .
 
 ## For Mac OS
 
-### Install Homebrew if you don't have it already
+### Install Homebrew if you don't have it already installed
 ```
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)
 ``` 
