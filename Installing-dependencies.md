@@ -36,7 +36,14 @@ cmake -DCMAKE_BUILD_TYPE=Release **-DCMAKE_INSTALL_PREFIX=/path/to/boost-dir** .
 
 
 ## For Mac 
+
+### Install Homebrew if you don't have it already
 ```
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)
+``` 
+### Then run below commands to install latest cmake and boost
+```
+brew doctor
 brew install cmake
 brew install boost
 ```
