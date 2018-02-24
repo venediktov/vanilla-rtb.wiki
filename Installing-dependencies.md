@@ -24,7 +24,7 @@ If you have root access then install it with apt-get command
 
 ```sudo apt-get install libboost-all-dev```
 
-If the above command brings version < 1.60 try nothing like this
+If the above command brings version < 1.60 try something like this
 
 ```sudo apt-get install libboost1.60-all-dev```
 
