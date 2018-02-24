@@ -21,11 +21,15 @@ dpkg -S /usr/include/boost/version.hpp
 sudo apt-get autoremove libboost1.58-dev:amd64
 ```
 If you have root access then install it with apt-get command
+
 ```sudo apt-get install libboost-all-dev```
+
 If the above command brings version < 1.60 try nothing like this
 
 ```sudo apt-get install libboost1.60-all-dev```
+
 Or even higher version 
+
 ```sudo apt-get install libboost1.64-all-dev```
 
 If you don't have root access on your machine then download and build boost in custom directory
