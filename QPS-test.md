@@ -76,7 +76,7 @@ Cpu7  : 82.5%us, 11.2%sy,  0.0%ni,  3.8%id,  0.0%wa,  0.0%hi,  2.5%si,  0.0%st
 ```
 
 
-**2a.) CPU 12 cores old AMD Opteron 6174 2.1 Ghz  512 Cache**
+## CPU 12 cores old AMD Opteron 6174 2.1 Ghz  512 Cache**
 
 ```
 ab -k -p REQUEST__SHORT_NOROOT_STRING.json -T application/json -n 10000 -c 10 http://localhost:8081/openrtb_handler/auction/123
@@ -94,7 +94,7 @@ HTML transferred:       3850693 bytes
 **Requests per second:    53223.82 [#/sec] (mean)**
 
 ```
-2b.) ab -k -p BID_REQUEST_BANNER.json -T application/json -n 50000 -c 100 http://localhost:8081/openrtb_handler/auction/123
+ab -k -p BID_REQUEST_BANNER.json -T application/json -n 50000 -c 100 http://localhost:8081/openrtb_handler/auction/123
 
 Concurrency Level:      100
 Time taken for tests:   1.134308 seconds
@@ -108,3 +108,28 @@ HTML transferred:       3854928 bytes
 ```
 
 **Requests per second:    44079.74 [#/sec] (mean)**
+
+## CPU 16 cores Intel(R) Xeon(R) CPU E5-2697 v3 @ 2.60GHz
+
+```
+ab -k -p BID_REQUEST_BANNER.json -T application/json -n 100000 -c 30 http://localhost:9081/bid/123
+
+Concurrency Level:      30
+Time taken for tests:   0.949118 seconds
+Complete requests:      100000
+Failed requests:        0
+Write errors:           0
+Keep-Alive requests:    100000
+Total transferred:      45700914 bytes
+Total POSTed:           98731584
+HTML transferred:       36000720 bytes
+Requests per second:    105360.98 [#/sec] (mean)
+Time per request:       0.285 [ms] (mean)
+Time per request:       0.009 [ms] (mean, across all concurrent requests)
+Transfer rate:          47021.55 [Kbytes/sec] received
+                        101586.48 kb/s sent
+                        148608.88 kb/s total
+
+```
+
+**Requests per second:    105360.98 [#/sec] (mean)**
