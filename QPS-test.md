@@ -76,7 +76,7 @@ Cpu7  : 82.5%us, 11.2%sy,  0.0%ni,  3.8%id,  0.0%wa,  0.0%hi,  2.5%si,  0.0%st
 ```
 
 
-## CPU 12 cores old AMD Opteron 6174 2.1 Ghz  512 Cache**
+## CPU 12 cores old AMD Opteron 6174 2.1 Ghz  512 Cache
 
 ```
 ab -k -p REQUEST__SHORT_NOROOT_STRING.json -T application/json -n 10000 -c 10 http://localhost:8081/openrtb_handler/auction/123
