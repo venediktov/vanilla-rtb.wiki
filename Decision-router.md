@@ -15,7 +15,7 @@ and first implementation based on this class in our examples
 * [examples/](../../tree/master/examples) -- root to our sandbox with examples
   * [bidder/](../../tree/master/examples/bidder) -- collection of application specific classes to support targeting
     * [decision_router.hpp](../../tree/master/examples/bidder/decision_router.hpp)
-    * [http_bidder_test.hpp](../../tree/master/examples/bidder/http_bidder_test.cpp)
+    * [http_bidder_test.hpp](../../blob/master/examples/bidder/http_bidder_test.cpp)
 
 used in our example for simple and most effective http_bidder **capable to bid on every impression @ 50K QPS**
 
