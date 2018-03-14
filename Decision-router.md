@@ -9,12 +9,12 @@ our core and common directories have some classes designed by our team to allow 
   * [core/](../blob/master/rtb/core/) -- generic structures shared in the project ( RTB specific )
   * [common/](../blob/master/rtb/common) -- generic RTB agnostic structures 
      * [decision_tree.hpp](../blob/master/rtb/common/decision_tree.hpp)
+     * [decision_router.hpp](../blob/master/examples/bidder/decision_router.hpp)
 
 and first implementation based on this class in our examples
 
 * [examples/](../blob/master/examples) -- root to our sandbox with examples
   * [bidder/](../blob/master/examples/bidder) -- collection of application specific classes to support targeting
-    * [decision_router.hpp](../blob/master/examples/bidder/decision_router.hpp)
     * [http_bidder_test.hpp](../blob/master/examples/bidder/http_bidder_test.cpp)
 
 used in our example for simple and most effective http_bidder **capable to bid on every impression @ 50K QPS**
