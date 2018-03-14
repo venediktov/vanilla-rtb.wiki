@@ -1,6 +1,6 @@
 [vanilla-rtb-extensions](https://github.com/vanilla-rtb/extensions) - Work in Progress 
 - Code Generators 
-- API for \:
+- API for NodeJS/Golang/PHP/Java/Python
 
 [JavaScript](https://github.com/vanilla-rtb/extensions/nodejs) - implemented
 
