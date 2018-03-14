@@ -9,7 +9,7 @@ our core and common directories have some classes designed by our team to allow 
   * [core/](../blob/master/rtb/core/) -- generic structures shared in the project ( RTB specific )
   * [common/](../blob/master/rtb/common) -- generic RTB agnostic structures 
      * [decision_tree.hpp](../blob/master/rtb/common/decision_tree.hpp)
-     * [decision_router.hpp](../blob/master/examples/bidder/decision_router.hpp)
+     * [decision_router.hpp](../blob/master/rtb/common/decision_router.hpp)
 
 and first implementation based on this class in our examples
 
