@@ -11,3 +11,8 @@
 [PHP](https://github.com/vanilla-rtb/extensions/tree/master/php) - not implemented
 
 [Python](https://github.com/vanilla-rtb/extensions/tree/master/php) - not implemented
+
+
+**VIDEO:**
+
+[![Alt text for your video](https://img.youtube.com/vi/saJQ-Y_VkCA/0.jpg)](http://www.youtube.com/watch?v=saJQ-Y_VkCA)
