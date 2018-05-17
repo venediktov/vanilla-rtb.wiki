@@ -2,15 +2,16 @@
 - Code Generators 
 - API for NodeJS/Golang/PHP/Java/Python
 
-[JavaScript](https://github.com/vanilla-rtb/extensions/tree/master/nodejs) - implemented
+[JavaScript](https://github.com/vanilla-rtb/extensions/tree/master/nodejs) - done
 
-[Golang](https://github.com/vanilla-rtb/extensions/tree/master/golang) - implemented 
+[Golang](https://github.com/vanilla-rtb/extensions/tree/master/golang) - done 
+
+[Python](https://github.com/vanilla-rtb/extensions/tree/master/python) - done
 
 [Java](https://github.com/vanilla-rtb/extensions/tree/master/java) - not implemented
 
 [PHP](https://github.com/vanilla-rtb/extensions/tree/master/php) - not implemented
 
-[Python](https://github.com/vanilla-rtb/extensions/tree/master/php) - not implemented
 
 
 **VIDEO:**
