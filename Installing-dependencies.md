@@ -34,12 +34,12 @@ Or even higher version
 
 If you don't have root access on your machine then download and build boost in custom directory
 
-Download version >= 1.60 
+Download version >= 1.67 
 ```bash
-mkdir boost160
-wget --no-check-certificate --quiet -O - http://sourceforge.net/projects/boost/files/boost/1.60.0/boost_1_60_0.tar.gz | tar --strip-components=1 -xz -C boost160
-cd boost160 
-./bootstrap.sh --with-toolset=gcc --with-libraries=program_options,system,regex,serialization,log,date_time
+mkdir boost167
+wget --no-check-certificate --quiet -O - https://dl.bintray.com/boostorg/release/1.67.0/source/boost_1_67_0.tar.gz | tar --strip-components=1 -xz -C boost167
+cd boost167 
+./bootstrap.sh --with-toolset=gcc --with-libraries=program_options,system,regex,serialization,log,date_time,test,file_system
 ./b2 toolset=gcc variant=release install --prefix=/usr/include
 ```
 If you don't use --prefix=  boost by default gets installed into /usr/local/include  
