@@ -40,7 +40,7 @@ mkdir boost167
 wget --no-check-certificate --quiet -O - https://dl.bintray.com/boostorg/release/1.67.0/source/boost_1_67_0.tar.gz | tar --strip-components=1 -xz -C boost167
 cd boost167 
 ./bootstrap.sh --with-toolset=gcc --with-libraries=program_options,system,regex,serialization,log,date_time,test,filesystem
-./b2 toolset=gcc variant=release install --prefix=/usr/include
+./b2 toolset=gcc variant=release install --prefix=/usr
 ```
 If you don't use --prefix=  boost by default gets installed into /usr/local/include  
 
@@ -62,3 +62,4 @@ brew install cmake
 brew install boost
 ```
 https://github.com/venediktov/vanilla-rtb/blob/master/README.md#mac-os-x-command-line-tools-
+
