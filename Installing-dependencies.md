@@ -83,6 +83,7 @@ make VERBOSE=1 -j4 install
 ```
 
 ### Mac OSX for gcc with boost 1.69.0 
+```
 mkdir boost169
 wget --no-check-certificate --quiet -O - https://dl.bintray.com/boostorg/release/1.69.0/source/boost_1_69_0.tar.gz | tar --strip-components=1 -xz -C boost169
 cd boost167 
