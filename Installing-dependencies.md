@@ -92,3 +92,8 @@ cd boost167
 CC=/usr/local/bin/gcc-9 CXX=/usr/local/bin/g++-9   ./bootstrap.sh --with-toolset=gcc --with-libraries=all
 ./b2 cxxflags=-std=c++17 toolset=gcc-9 variant=release install --prefix=/usr/local
 ```
+
+###  Cmake and Boost 1.70.00
+Set Boost_NO_BOOST_CMAKE to ON to disable the search for boost-cmake.
+
+`SET ( Boost_NO_BOOST_CMAKE ON )`
