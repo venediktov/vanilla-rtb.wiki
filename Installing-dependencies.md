@@ -70,7 +70,7 @@ mkdir boost167
 wget --no-check-certificate --quiet -O - https://dl.bintray.com/boostorg/release/1.67.0/source/boost_1_67_0.tar.gz | tar --strip-components=1 -xz -C boost167
 cd boost167 
 CC=/usr/local/bin/gcc-9 CXX=/usr/local/bin/g++-9   ./bootstrap.sh --with-toolset=gcc --with-libraries=all
-./b2 toolset=gcc-9 variant=release install --prefix=/usr
+./b2 toolset=gcc-9 variant=release install --prefix=/usr/local
 ```
 Refer to the gcc compiler on Mac when building vanilla-rtb 
 
