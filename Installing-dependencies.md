@@ -63,3 +63,19 @@ brew install boost
 ```
 https://github.com/venediktov/vanilla-rtb/blob/master/README.md#mac-os-x-command-line-tools-
 
+
+## For Mac OS with gcc
+```
+mkdir boost167
+wget --no-check-certificate --quiet -O - https://dl.bintray.com/boostorg/release/1.67.0/source/boost_1_67_0.tar.gz | tar --strip-components=1 -xz -C boost167
+cd boost167 
+CC=/usr/local/bin/gcc-9 CXX=/usr/local/bin/g++-9   ./bootstrap.sh --with-toolset=gcc --with-libraries=all
+./b2 toolset=gcc-9 variant=release install --prefix=/usr
+```
+Refer to the gcc compiler on Mac when building vanilla-rtb 
+```
+mkdir Release
+cd Release
+cmake -DCMAKE_C_COMPILER=/usr/local/bin/gcc-9 -DCMAKE_CXX_COMPILER=/usr/local/bin/g++-9 -DCMAKE_BUILD_TYPE=Release .. -G "Unix Makefiles"
+make VERBOSE=1 -j4 install
+```
