@@ -74,7 +74,7 @@ CC=/usr/local/bin/gcc-9 CXX=/usr/local/bin/g++-9   ./bootstrap.sh --with-toolset
 ./b2 toolset=gcc-9 variant=release install --prefix=/usr/local
 ```
 
-next under vanilla-rtb root 
+when building vanilla-rtb under root refer to gcc compiler version either by name of gcc executable or full path  
 ```
 mkdir Release
 cd Release
