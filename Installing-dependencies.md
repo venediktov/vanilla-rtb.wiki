@@ -64,7 +64,7 @@ brew install boost
 https://github.com/venediktov/vanilla-rtb/blob/master/README.md#mac-os-x-command-line-tools-
 
 
-## For Mac OS with gcc
+## For Mac OS with gcc or if boost cherry picked version needed
 ```
 mkdir boost167
 wget --no-check-certificate --quiet -O - https://dl.bintray.com/boostorg/release/1.67.0/source/boost_1_67_0.tar.gz | tar --strip-components=1 -xz -C boost167
