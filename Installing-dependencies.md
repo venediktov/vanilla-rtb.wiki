@@ -81,3 +81,11 @@ cd Release
 cmake -DCMAKE_C_COMPILER=/usr/local/bin/gcc-9 -DCMAKE_CXX_COMPILER=/usr/local/bin/g++-9 -DCMAKE_BUILD_TYPE=Release .. -G "Unix Makefiles"
 make VERBOSE=1 -j4 install
 ```
+
+### Mac OSX for gcc with boost 1.69.0 
+mkdir boost169
+wget --no-check-certificate --quiet -O - https://dl.bintray.com/boostorg/release/1.69.0/source/boost_1_69_0.tar.gz | tar --strip-components=1 -xz -C boost169
+cd boost167 
+CC=/usr/local/bin/gcc-9 CXX=/usr/local/bin/g++-9   ./bootstrap.sh --with-toolset=gcc --with-libraries=all
+./b2 cxxflags=-std=c++17 toolset=gcc-9 variant=release install --prefix=/usr/local
+```
