@@ -67,6 +67,7 @@ https://github.com/venediktov/vanilla-rtb/blob/master/README.md#mac-os-x-command
 
 ## For Mac OS with gcc or if boost cherry picked version needed
 ```
+brew remove boost
 mkdir boost167
 wget --no-check-certificate --quiet -O - https://dl.bintray.com/boostorg/release/1.67.0/source/boost_1_67_0.tar.gz | tar --strip-components=1 -xz -C boost167
 cd boost167 
@@ -84,6 +85,7 @@ make VERBOSE=1 -j4 install
 
 ### Mac OSX for gcc with boost 1.69.0 
 ```
+brew remove boost
 mkdir boost169
 wget --no-check-certificate --quiet -O - https://dl.bintray.com/boostorg/release/1.69.0/source/boost_1_69_0.tar.gz | tar --strip-components=1 -xz -C boost169
 cd boost167 
