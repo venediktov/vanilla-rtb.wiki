@@ -73,6 +73,7 @@ CC=/usr/local/bin/gcc-9 CXX=/usr/local/bin/g++-9   ./bootstrap.sh --with-toolset
 ./b2 toolset=gcc-9 variant=release install --prefix=/usr
 ```
 Refer to the gcc compiler on Mac when building vanilla-rtb 
+under vanilla-rtb root 
 ```
 mkdir Release
 cd Release
